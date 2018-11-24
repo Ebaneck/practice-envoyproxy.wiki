@@ -1,5 +1,9 @@
 Use this tutorial to process the xds body and make routing decisions based on the node id and cluster id found in the request body.
 
+To install the nginx lua module on debian, run the following
+
+`sudo apt-get install nginx-extras`
+
 https://yos.io/2016/01/28/building-an-api-gateway-with-lua-and-nginx/
 
 
